@@ -9,5 +9,5 @@ This wiki page will be updated at adding new files.
 |   |   |   |   |   |   |   |   |
 
   *)A package has some codes for Gazebo.  
- **)A package has some codes for ROS(Almost packages has some launch files for just starting themselves. If a package has no code as ROS node, this column will be filled with "NO").  
+ **)A package has some codes for ROS(Almost packages have some launch files for just starting themselves. If a package has no code as ROS node, this column will be filled with "NO").  
 ***)Names of gazebo models which a package has.  
