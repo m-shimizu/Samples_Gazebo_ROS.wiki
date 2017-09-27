@@ -1,5 +1,5 @@
 This repository is a stack of sample codes for Gazebo and/or ROS , sample models and worlds for Gazebo.  
-I will organize samples separately as a ROS package except gazebo models, you can find location of a sample by using "roscd <Package Name>". 
+I will organize samples separately as a ROS package except gazebo models, you can find location of a sample by using "roscd \<Package Name\>". 
 Package name of a sample, you can find it in the below table.  
 The table including one screen shot by each sample, it will help you to understand samples.  
 This wiki page will be updated at adding a new sample.  
