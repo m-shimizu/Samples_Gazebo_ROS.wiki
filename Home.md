@@ -1,4 +1,3 @@
-__Repository Mind : "No Gain , No Effort"__  
 This repository is a stack of sample codes for Gazebo and/or ROS , sample models and worlds for Gazebo.  
 I will organize samples separately as a ROS package except gazebo models, you can find location of a sample by using "roscd <Package Name>". 
 Package name of a sample, you can find it in the below table.  
@@ -15,3 +14,5 @@ This wiki page will be updated at adding a new sample.
   *)A package has some codes for Gazebo.  
  **)A package has some codes for ROS(Almost packages have some launch files for just starting themselves. If a package has no code as ROS node, this column will be filled with "NO").  
 ***)Names of gazebo models which a package has.  
+
+__Repository Mind : "No Effort , No Gain"__  
