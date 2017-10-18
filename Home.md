@@ -4,7 +4,7 @@ Package name of a sample, you can find it in the below table.
 The table including one screen shot by each sample, it will help you to understand samples.  
 This wiki page will be updated at adding a new sample.  
 
-|Package Name|Screen Shot|Update Date|Description|Run|4Gazebo*|4ROS**|Models***|
+|Package Name|Screen Shot|Update Date|Description|Run|G*|R*|M*|
 |---|---|---|---|---|---|---|---|
 |rubbles|![rubbles image](wiki/img/rubbles.png)|27 Sep. 2017|Spawn box with random geometry|roslaunch rubbles spawn_rubbles.launch|Yes|No|-|
 <!--
@@ -16,8 +16,8 @@ This wiki page will be updated at adding a new sample.
 -->
 
 
-  *)A package has some codes for Gazebo.  
- **)A package has some codes for ROS(Almost packages have some launch files for just starting themselves. If a package has no code as ROS node, this column will be filled with "NO").  
-***)Names of gazebo sdf models which a package has.  
+ G*)A package has some codes for Gazebo.  
+ R*)A package has some codes for ROS(Almost packages have some launch files for just starting themselves. If a package has no code as ROS node, this column will be filled with "NO").  
+ M*)Names of gazebo sdf models which a package has.  
 
 __Repository Mind : "No Effort , No Gain"__  
