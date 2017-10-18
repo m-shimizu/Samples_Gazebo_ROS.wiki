@@ -6,18 +6,15 @@ This wiki page will be updated at adding a new sample.
 
 |Package Name|Screen Shot|Update Date|Description|Run|G*|R*|M*|
 |---|---|---|---|---|---|---|---|
-|rubbles|![rubbles image](wiki/img/rubbles.png)|27 Sep. 2017|Spawn box with random geometry|roslaunch rubbles spawn_rubbles.launch|Yes|No|-|
+|rubbles|![rubbles image](wiki/img/rubbles.png)|27 Sep.2017|Spawn rubbles in random geometry|roslaunch rubbles spawn_rubbles.launch|Yes|No|-|
+|spring|![spring image](wiki/img/spring.png)|18 Oct.2017|Spawn a functionable spring model|roslaunch spring spawn_spring.launch|Yes|No|spring|
 <!--
-|   |   |   |   |   |   |   |   |
-|Package Name|4Gazebo*|4ROS**|Models***|Run|Description|Screen Shot|Update Date|
-|---|---|---|---|---|---|---|---|
-|rubbles|Yes|No|-|roslaunch rubbles spawn_rubbles.launch|Spawn box with random geometry|![rubbles image](wiki/img/rubbles.png)|27 Sep. 2017|
-
+|NAME|![NAME image](wiki/img/NAME.png)|DATE|DESC|roslaunch NAME spawn_NAME.launch|GZB?|ROS?|MDL?|
 -->
 
 
  G*)A package has some codes for Gazebo.  
  R*)A package has some codes for ROS(Almost packages have some launch files for just starting themselves. If a package has no code as ROS node, this column will be filled with "NO").  
- M*)Names of gazebo sdf models which a package has.  
+ M*)Names of gazebo models which a package has.  
 
 __Repository Mind : "No Effort , No Gain"__  
