@@ -10,6 +10,7 @@ This wiki page will be updated at adding a new sample.
 |[spring](https://github.com/m-shimizu/Samples_Gazebo_ROS/tree/master/src/spring)|![spring image](wiki/img/spring.png)|18 Oct.2017|A functionable spring model|Yes|No|
 |[fourlegs](https://github.com/m-shimizu/Samples_Gazebo_ROS/tree/master/src/fourlegs)|![fourlegs image](wiki/img/fourlegs.png)|29 Oct.2017|A walking quadruped robot model|Yes|No|
 |[crawler_robot](https://github.com/m-shimizu/Samples_Gazebo_ROS/tree/master/src/crawler_robot)|![crawler_robot image](wiki/img/crawler_robot.png)|15 Nov.2017|A crawler robot model with a controller software|Yes|No|
+|[crawler_robot_ros](https://github.com/m-shimizu/Samples_Gazebo_ROS/tree/master/src/crawler_robot_ros)|![crawler_robot image](wiki/img/crawler_robot.png)|16 Mar.2018|A crawler robot model with a ROS controller software|Yes|Yes|
 |[twolinkarm](https://github.com/m-shimizu/Samples_Gazebo_ROS/tree/master/src/twolinkarm)|![twolinkarm image](wiki/img/twoLinkArm.png)|2 Feb.2018|A two link arm robot model|Yes|No|
 |[centaur](https://github.com/m-shimizu/Samples_Gazebo_ROS/tree/master/src/centaur)|![centaur image](wiki/img/centaur.png)|28 Feb.2018|A centaur robot model|Yes|Yes|
 |[quadrotor](https://github.com/m-shimizu/Samples_Gazebo_ROS/tree/master/src/quadrotor)|![quadrotor image](wiki/img/quadrotor.png)|28 Feb.2018|A quadrotor robot model|Yes|Yes|
